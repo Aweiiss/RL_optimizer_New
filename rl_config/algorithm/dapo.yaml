@@ -1,0 +1,4 @@
+name: dapo
+tasks: [actor_gen, actor_train]
+dependencies:
+  - {src: actor_gen, dst: actor_train, type: data}
