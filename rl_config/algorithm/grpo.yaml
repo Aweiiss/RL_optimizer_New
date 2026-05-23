@@ -1,0 +1,5 @@
+name: grpo
+tasks: [actor_gen, ref_inf, actor_train]
+dependencies:
+  - {src: actor_gen, dst: ref_inf, type: data}
+  - {src: ref_inf, dst: actor_train, type: data}
